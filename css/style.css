@@ -10,12 +10,12 @@ h1,h2{font-family:Yeseva,Georgia,serif;font-weight:400;line-height:1.06}
 button{font:inherit;color:inherit;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
 :focus-visible{outline:3px solid var(--berry);outline-offset:4px;border-radius:12px}
 .fix{position:fixed;left:0;top:0;width:100%;height:var(--vh);pointer-events:none}
-.bg,#scene{position:fixed;left:0;top:0;width:100%;height:var(--vh);height:100lvh;pointer-events:none}
+.bg,#scene,#still{position:fixed;left:0;top:0;width:100%;height:var(--vh);height:100lvh;pointer-events:none}
 #probe{position:absolute;visibility:hidden;width:1px;height:100vh;height:100lvh;top:0}
 #dusk{background:radial-gradient(70% 52% at 50% 50%,#C9718A,#8F3F5C 60%,#6A2743)}
 #day{background:radial-gradient(64% 50% at 50% 46%,#FFF4F4 0,#FDE3E8 40%,#F8CBD5 74%,#F2B4C2);opacity:0;transition:opacity 2.6s ease}
 .lit #day{opacity:1}
-#scene{z-index:1;display:block;opacity:0;transition:opacity 1.2s}.ready #scene{opacity:1}
+#still{z-index:1;visibility:hidden}#scene{z-index:1;display:block;opacity:0;transition:opacity 1.2s}.ready #scene{opacity:1}
 #scrim{z-index:2;opacity:0}
 
 /* the first screen */
@@ -37,7 +37,7 @@ button{font:inherit;color:inherit;border:0;cursor:pointer;-webkit-tap-highlight-
 #hint,#taphint{z-index:6;opacity:0;display:flex;justify-content:center;align-items:flex-end;padding-bottom:max(26px,env(safe-area-inset-bottom))}
 #hint span,#taphint span{background:var(--cream);color:var(--berry);padding:10px 22px;border-radius:24px}
 #track{position:relative;z-index:0}
-#grab{position:fixed;left:0;top:0;z-index:7;display:none;cursor:grab;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+#grab{position:fixed;left:0;top:0;z-index:7;display:none;cursor:grab;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
 #grab.on{cursor:grabbing}
 #sound{position:fixed;z-index:15;right:12px;top:12px;min-height:44px;padding:0 16px;border-radius:22px;background:var(--cream);color:var(--ink);font-size:15px}
 
@@ -92,4 +92,4 @@ button{font:inherit;color:inherit;border:0;cursor:pointer;-webkit-tap-highlight-
  #merry{display:none}#hint,#taphint{padding-bottom:40px}
 }
 .flat{overflow:auto!important;height:auto!important}.flat .fix,.flat .bg,.flat #scene,.flat #grab{display:none}.flat figure,.plain{max-width:520px;margin:0 auto;padding:30px 20px}.flat figure img{width:100%;margin-bottom:14px;border:12px solid #fff;border-bottom-width:40px}.flat #track{height:auto!important}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.2s!important;transition-delay:0s!important}}
+#fps{position:fixed;z-index:40;left:10px;top:10px;padding:4px 10px;border-radius:14px;background:rgba(79,23,48,.75);color:#fff;font-size:13px;pointer-events:none}
