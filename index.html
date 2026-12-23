@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en" class="locked"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow,noimageindex"><meta name="theme-color" content="#F6C4CF"><title>For you</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23F3BFCB'/%3E%3Cpath d='M13 0h6v32h-6zM0 13h32v6H0z' fill='%238E2748'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<div id="dusk" class="bg"></div><div id="day" class="bg"></div>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div id="scrim" class="fix"></div>
+<div id="title" class="fix"><p class="date">25 December</p><h1 data-fit><em>Happy birthday,</em> <span data-name></span></h1><p class="cue">Scroll down</p></div>
+<div id="words" class="fix"></div>
+<p id="hint" class="fix" aria-hidden="true"><span>Drag to turn us around</span></p>
+<p id="taphint" class="fix" aria-hidden="true"><span>Tap a photo to see all of it</span></p>
+<main id="track"></main>
+<section id="card" class="fix"><div id="book">
+<div class="page" id="inside"><div id="window"><div id="text"><h2 data-fit>Dear <span data-name></span>,</h2></div></div><p class="sign" data-from></p><p id="more">Keep scrolling</p></div>
+<div id="front"><div class="page face" id="cover"><div id="art"></div><div class="wish"><b>Happy<br>Birthday</b><span data-name data-fit></span></div></div>
+<div class="page face" id="left"><div id="garland"></div><p>Merry<br>Christmas,<br>too</p></div></div>
+</div><p id="merry">Merry<br>Christmas,<br>too</p></section>
+<div id="grab" tabindex="0" role="img" aria-label="A figure of the two of you. Use the left and right arrow keys to turn it."></div>
+<button id="sound" type="button" hidden>Music on</button>
+<div id="big" role="dialog" aria-label="Photo"><img alt="Photo of the two of you"></div>
+<div id="gate"><div class="note"><b data-fit>For <span data-name></span></b><button id="enter" type="button" disabled>Loading</button></div></div>
+<div id="probe" aria-hidden="true"></div>
+
+<script src="words.js"></script>
+<script src="js/photos.js"></script>
+<script src="js/app.js"></script>
+</body></html>
